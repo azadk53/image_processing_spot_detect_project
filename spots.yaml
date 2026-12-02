@@ -1,0 +1,5 @@
+path: C:/Users/mista/OneDrive/Desktop/image_processing_spot_detect_project/dataset
+train: images/train
+val: images/val
+names:
+  0: white_spot
